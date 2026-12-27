@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="token" content="%%TOKEN%%">
+<title>Analizza EXE</title>
+<link rel="stylesheet" href="/stile.css">
+</head>
+<body>
+<main>
+  <header>
+    <h1>Analizza EXE</h1>
+    <p>Controlla un programma, un installer o un archivio senza mai eseguirlo. Il file resta su questo PC.</p>
+  </header>
+
+  <section id="scelta" aria-label="Scegli il file">
+    <label id="zona" for="file">
+      <strong>Trascina qui un file</strong>
+      <span>oppure fai clic per sceglierlo (.exe, .msi, .zip, .7z, .rar, .bat…)</span>
+      <input type="file" id="file">
+    </label>
+    <form id="modulo">
+      <label for="percorso">Percorso di un file sul PC (comodo per i file molto grandi)</label>
+      <div class="riga">
+        <input type="text" id="percorso" placeholder="H:\Giochi\setup.exe" spellcheck="false" autocomplete="off">
+        <button type="submit">Analizza</button>
+      </div>
+      <label for="password">Password dell'archivio, se ce l'ha</label>
+      <input type="text" id="password" spellcheck="false" autocomplete="off">
+    </form>
+  </section>
+
+  <p id="stato" role="status" hidden></p>
+  <article id="rapporto" hidden></article>
+</main>
+<script src="/app.js"></script>
+</body>
+</html>

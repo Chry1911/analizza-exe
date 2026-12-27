@@ -1,0 +1,6 @@
+{
+  "96977230ec525016eb8af28b8db35ae891235645bcfd41e5cd19be3655c0e464": "VODKA-x64.7z: falso launcher riconosciuto da Defender come trojan",
+  "dbedba0ed0482bb074d65060480d0f9098a71f28b824c51d24e15e1fc7ebbf8e": "Eseguibile dentro VODKA-x64.7z: manomette Defender e apre porte",
+  "affe0a35a6a728244180800eb76d0cbe0322ebe9501afbe125ecef11e89e860e": "Vodka-Continued-Setup.zip: riconosciuto da Defender come trojan",
+  "15a07aa83014c90a2b8a1d52f9fe51541ff0fb982ee690c85795e5b578de386c": "Main.asi (ViceDrop.asi): scarica altri file da un server anonimo"
+}
